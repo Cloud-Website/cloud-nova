@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Nova — Home</title>
+<style>
+:root{
+  --bg-main:#FFFAE3; /* AWS-style cream/yellow */
+  --accent-primary:#F0C419; /* Dark yellow accent */
+  --accent-secondary:#7B2CBF; /* Purple accent for buttons */
+  --text-main:#1A1A1A; /* Black text */
+  --text-muted:#4D4D4D;
+  --max-width:1200px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+body{background:var(--bg-main);color:var(--text-main);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;}
+
+/* ---------- Header ---------- */
+header{
+  position:fixed;top:0;left:0;width:100%;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:var(--bg-main);z-index:100;
+}
+.brand-menu{display:flex;align-items:center;gap:40px;}
+.brand{font-weight:900;font-size:24px;letter-spacing:1px;color:var(--text-main);}
+.nav-btns{display:flex;gap:20px;}
+.nav-btns button{background:transparent;border:none;color:var(--text-muted);padding:6px 12px;border-radius:8px;transition:0.2s;font-weight:700;}
+.nav-btns button:hover{color:var(--text-main);transform:translateY(-2px);}
+.nav-btns button.active{color:var(--text-main);border-bottom:2px solid var(--accent-primary);}
+
+/* ---------- Hero ---------- */
+.hero{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:100vh;padding-top:120px;position:relative;}
+.hero h1{font-size:64px;font-weight:900;color:var(--text-main);margin-bottom:20px;z-index:2;position:relative;}
+.hero p{font-size:18px;color:var(--text-muted);margin-bottom:40px;max-width:700px;line-height:1.6;z-index:2;position:relative;}
+.btn-primary{background:linear-gradient(90deg,var(--accent-secondary),var(--accent-primary));color:#fff;padding:14px 26px;border:none;border-radius:12px;font-weight:700;font-size:18px;display:flex;align-items:center;gap:12px;transition:0.2s;z-index:2;position:relative;}
+.btn-primary:hover{opacity:0.9;transform:translateY(-2px);}
+
+/* ---------- Hero Icon ---------- */
+.hero-art{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:500px;height:400px;opacity:0.2;}
+.cloud-svg{width:100%;height:100%;animation: floaty 6s ease-in-out infinite;}
+@keyframes floaty{0%{transform:translateY(0);}50%{transform:translateY(-15px);}100%{transform:translateY(0);}}
+
+footer{text-align:center;color:var(--text-muted);margin:40px 0 80px;font-size:14px;}
+
+/* Responsive */
+@media(max-width:980px){.hero h1{font-size:48px;}.hero p{font-size:16px;}.hero-art{width:300px;height:250px;}}
+@media(max-width:768px){header{flex-direction:column;align-items:flex-start;gap:12px;padding:16px;}.nav-btns{gap:12px;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand-menu">
+    <div class="brand">Cloud Nova</div>
+    <div class="nav-btns">
+      <button class="active">Home</button>
+      <button>Cloud</button>
+      <button>Characteristics</button>
+      <button>Platforms</button>
+      <button>Architecture</button>
+      <button>Service Models</button>
+      <button>Deployment</button>
+    </div>
+  </div>
+</header>
+
+<main class="hero">
+  <h1>Cloud Computing</h1>
+  <p>Explore cloud computing fundamentals, architecture, service models, and deployment types with interactive animations and modern AWS-style design.</p>
+  <a href="cloud.html"><button class="btn-primary">Start Learning →</button></a>
+
+  <div class="hero-art">
+    <svg class="cloud-svg" viewBox="0 0 640 480">
+      <ellipse cx="260" cy="180" rx="170" ry="80" fill="#F0C419"/>
+      <circle cx="200" cy="160" r="70" fill="#7B2CBF"/>
+      <circle cx="320" cy="130" r="90" fill="#F0C419"/>
+    </svg>
+  </div>
+</main>
+
+<footer>
+  © <strong>Cloud Nova</strong> · Cloud Computing Basics
+</footer>
+
+</body>
+</html>

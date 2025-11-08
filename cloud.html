@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Nova — What is Cloud</title>
+<style>
+:root{
+  --bg-main:#FFFAE3;
+  --accent-primary:#F0C419;
+  --accent-secondary:#7B2CBF;
+  --text-main:#1A1A1A;
+  --text-muted:#4D4D4D;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+body{background:var(--bg-main);color:var(--text-main);}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;}
+
+/* Header */
+header{
+  position:fixed;top:0;left:0;width:100%;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:var(--bg-main);z-index:100;
+}
+.brand-menu{display:flex;align-items:center;gap:40px;}
+.brand{font-weight:900;font-size:24px;color:var(--text-main);}
+.nav-btns{display:flex;gap:20px;}
+.nav-btns button{background:transparent;border:none;color:#4D4D4D;padding:6px 12px;border-radius:8px;transition:0.2s;font-weight:700;}
+.nav-btns button:hover{color:var(--text-main);transform:translateY(-2px);}
+.nav-btns button.active{color:var(--text-main);border-bottom:2px solid var(--accent-primary);}
+
+/* Main Content */
+main{padding:160px 40px 80px 40px;max-width:900px;margin:0 auto; text-align:center;}
+h1{font-size:48px;font-weight:900;margin-bottom:20px;}
+p{font-size:18px;color:var(--text-muted);line-height:1.6;margin-bottom:40px;}
+
+/* Graphical Representation */
+.graphic{display:flex;justify-content:center;gap:20px;margin-bottom:40px;}
+.cloud-box{width:120px;height:80px;background:var(--accent-primary);border-radius:20px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+.arrow{font-size:32px;color:var(--accent-secondary);align-self:center;}
+
+/* NEXT button */
+.next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--accent-secondary),var(--accent-primary));color:#fff;padding:12px 24px;border:none;border-radius:12px;font-weight:700;font-size:16px;transition:0.2s;}
+.next-btn:hover{opacity:0.9;transform:translateY(-2px);}
+
+footer{text-align:center;color:#4D4D4D;margin:40px 0 80px;font-size:14px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand-menu">
+    <div class="brand">Cloud Nova</div>
+    <div class="nav-btns">
+      <button>Home</button>
+      <button class="active">Cloud</button>
+      <button>Characteristics</button>
+      <button>Platforms</button>
+      <button>Architecture</button>
+      <button>Service Models</button>
+      <button>Deployment</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1>What is Cloud?</h1>
+  <p>
+    Cloud computing is the delivery of computing services—including servers, storage, databases, networking, software, and analytics—over the Internet (“the cloud”). It allows businesses and individuals to access resources and applications without managing physical hardware, enabling scalability, flexibility, and cost savings.
+  </p>
+
+  <!-- Graphical Representation -->
+  <div class="graphic">
+    <div class="cloud-box">Server</div>
+    <div class="arrow">→</div>
+    <div class="cloud-box">Storage</div>
+    <div class="arrow">→</div>
+    <div class="cloud-box">Apps</div>
+  </div>
+
+  <!-- NEXT Button -->
+  <a href="characteristics.html"><button class="next-btn">Next →</button></a>
+</main>
+
+<footer>
+  © <strong>Cloud Nova</strong> · Cloud Computing Basics
+</footer>
+
+</body>
+</html>

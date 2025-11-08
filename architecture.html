@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Nova — Cloud Architecture</title>
+<style>
+:root{
+  --bg-main:#FFFAE3;
+  --accent-primary:#F0C419;
+  --accent-secondary:#7B2CBF;
+  --text-main:#1A1A1A;
+  --text-muted:#4D4D4D;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+body{background:var(--bg-main);color:var(--text-main);}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;}
+
+/* Header */
+header{
+  position:fixed;top:0;left:0;width:100%;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:var(--bg-main);z-index:100;
+}
+.brand-menu{display:flex;align-items:center;gap:40px;}
+.brand{font-weight:900;font-size:24px;color:var(--text-main);}
+.nav-btns{display:flex;gap:20px;}
+.nav-btns button{background:transparent;border:none;color:#4D4D4D;padding:6px 12px;border-radius:8px;transition:0.2s;font-weight:700;}
+.nav-btns button:hover{color:var(--text-main);transform:translateY(-2px);}
+.nav-btns button.active{color:var(--text-main);border-bottom:2px solid var(--accent-primary);}
+
+/* Main Content */
+main{padding:160px 40px 80px 40px;max-width:1000px;margin:0 auto;text-align:center;}
+h1{font-size:48px;font-weight:900;margin-bottom:20px;}
+p{font-size:18px;color:var(--text-muted);margin-bottom:40px;line-height:1.5;}
+
+/* Architecture Boxes */
+.arch-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:40px;
+  margin-bottom:40px;
+}
+.arch-box{
+  background:#fff3c8;
+  padding:30px;
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+  box-shadow:0 6px 16px rgba(0,0,0,0.1);
+  transition:transform 0.3s ease;
+}
+.arch-box:hover{
+  transform:rotateY(5deg) rotateX(3deg) scale(1.03);
+}
+.arch-box .icon{
+  font-size:70px;
+  animation: floaty 4s ease-in-out infinite;
+  color:#7B2CBF;
+}
+.arch-box h3{font-size:28px;font-weight:900;color:var(--text-main);}
+.arch-box p{font-size:18px;color:var(--text-muted);line-height:1.5;text-align:left;}
+
+/* Floating Animation */
+@keyframes floaty{0%{transform:translateY(0);}50%{transform:translateY(-10px);}100%{transform:translateY(0);}}
+
+/* NEXT button */
+.next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--accent-secondary),var(--accent-primary));color:#fff;padding:12px 24px;border:none;border-radius:12px;font-weight:700;font-size:16px;transition:0.2s;}
+.next-btn:hover{opacity:0.9;transform:translateY(-2px);}
+
+footer{text-align:center;color:#4D4D4D;margin:40px 0 80px;font-size:14px;}
+
+/* Responsive */
+@media(max-width:650px){.arch-box{padding:20px;}}
+</style>
+<!-- Font Awesome for tech icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+  <div class="brand-menu">
+    <div class="brand">Cloud Nova</div>
+    <div class="nav-btns">
+      <button>Home</button>
+      <button>Cloud</button>
+      <button>Characteristics</button>
+      <button>Platforms</button>
+      <button class="active">Architecture</button>
+      <button>Service Models</button>
+      <button>Deployment</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1>Cloud Architecture</h1>
+  <p>Cloud architecture is divided into Frontend and Backend layers, each handling different aspects of cloud computing systems.</p>
+
+  <div class="arch-grid">
+    <!-- Frontend Architecture -->
+    <div class="arch-box">
+      <i class="fas fa-desktop icon"></i>
+      <h3>Frontend Architecture</h3>
+      <p>
+        - User interface components like web applications and mobile apps.<br>
+        - Client-side logic using HTML, CSS, JavaScript frameworks.<br>
+        - Interaction with backend via APIs and microservices.<br>
+        - Rendering dynamic content and visualizing data for users.<br>
+        - Handles requests, input validation, and presentation layer.
+      </p>
+    </div>
+
+    <!-- Backend Architecture -->
+    <div class="arch-box">
+      <i class="fas fa-server icon"></i>
+      <h3>Backend Architecture</h3>
+      <p>
+        - Server-side logic, business rules, and data processing.<br>
+        - Databases for persistent storage (SQL/NoSQL).<br>
+        - API endpoints and microservices for communication.<br>
+        - Authentication, authorization, and security handling.<br>
+        - Integration with cloud services like compute, storage, and messaging.
+      </p>
+    </div>
+  </div>
+
+  <a href="service_models.html"><button class="next-btn">Next →</button></a>
+</main>
+
+<footer>
+  © <strong>Cloud Nova</strong> · Cloud Computing Basics
+</footer>
+
+</body>
+</html>

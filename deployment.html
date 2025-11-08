@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Nova — Deployment Models</title>
+<style>
+:root{
+  --bg-main:#FFFAE3;
+  --accent-primary:#F0C419;
+  --accent-secondary:#7B2CBF;
+  --text-main:#1A1A1A;
+  --text-muted:#4D4D4D;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+body{background:var(--bg-main);color:var(--text-main);}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;}
+
+/* Header */
+header{
+  position:fixed;top:0;left:0;width:100%;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:var(--bg-main);z-index:100;
+}
+.brand-menu{display:flex;align-items:center;gap:40px;}
+.brand{font-weight:900;font-size:24px;color:var(--text-main);}
+.nav-btns{display:flex;gap:20px;}
+.nav-btns button{background:transparent;border:none;color:#4D4D4D;padding:6px 12px;border-radius:8px;transition:0.2s;font-weight:700;}
+.nav-btns button:hover{color:var(--text-main);transform:translateY(-2px);}
+.nav-btns button.active{color:var(--text-main);border-bottom:2px solid var(--accent-primary);}
+
+/* Main Content */
+main{padding:160px 40px 80px 40px;max-width:1000px;margin:0 auto;text-align:center;}
+h1{font-size:48px;font-weight:900;margin-bottom:20px;}
+p{font-size:18px;color:var(--text-muted);margin-bottom:40px;line-height:1.5;}
+
+/* Deployment Boxes */
+.deploy-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:40px;
+  margin-bottom:40px;
+}
+.deploy-box{
+  background:#fff3c8;
+  padding:30px;
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+  box-shadow:0 6px 16px rgba(0,0,0,0.1);
+  transition:transform 0.3s ease;
+}
+.deploy-box:hover{
+  transform:rotateY(5deg) rotateX(3deg) scale(1.03);
+}
+.deploy-box .icon{
+  font-size:70px;
+  animation: floaty 4s ease-in-out infinite;
+  color:#7B2CBF;
+}
+.deploy-box h3{font-size:28px;font-weight:900;color:var(--text-main);}
+.deploy-box p{font-size:18px;color:var(--text-muted);line-height:1.5;text-align:left;}
+
+/* Floating Animation */
+@keyframes floaty{0%{transform:translateY(0);}50%{transform:translateY(-10px);}100%{transform:translateY(0);}}
+
+/* NEXT/Home button */
+.next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--accent-secondary),var(--accent-primary));color:#fff;padding:12px 24px;border:none;border-radius:12px;font-weight:700;font-size:16px;transition:0.2s;}
+.next-btn:hover{opacity:0.9;transform:translateY(-2px);}
+
+footer{text-align:center;color:#4D4D4D;margin:40px 0 80px;font-size:14px;}
+
+/* Responsive */
+@media(max-width:650px){.deploy-box{padding:20px;}}
+</style>
+<!-- Font Awesome for tech icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+  <div class="brand-menu">
+    <div class="brand">Cloud Nova</div>
+    <div class="nav-btns">
+      <button>Home</button>
+      <button>Cloud</button>
+      <button>Characteristics</button>
+      <button>Platforms</button>
+      <button>Architecture</button>
+      <button>Service Models</button>
+      <button class="active">Deployment</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1>Deployment Models</h1>
+  <p>Deployment models define how cloud services are made available to users. The main types are Public, Private, Hybrid, and Community Cloud.</p>
+
+  <div class="deploy-grid">
+    <!-- Public Cloud -->
+    <div class="deploy-box">
+      <i class="fas fa-globe icon"></i>
+      <h3>Public Cloud</h3>
+      <p>
+        Resources are shared among multiple organizations over the internet. Cost-effective and scalable, managed by cloud providers.<br>
+        Examples: AWS, Azure, Google Cloud.
+      </p>
+    </div>
+
+    <!-- Private Cloud -->
+    <div class="deploy-box">
+      <i class="fas fa-building icon"></i>
+      <h3>Private Cloud</h3>
+      <p>
+        Dedicated infrastructure for a single organization. Provides higher security and control, hosted on-premises or by a provider.<br>
+        Examples: VMware vSphere, IBM Private Cloud.
+      </p>
+    </div>
+
+    <!-- Hybrid Cloud -->
+    <div class="deploy-box">
+      <i class="fas fa-exchange-alt icon"></i>
+      <h3>Hybrid Cloud</h3>
+      <p>
+        Combines public and private clouds for flexibility and security. Sensitive data stays private, while scalable workloads run on public cloud.<br>
+        Examples: Azure Stack, AWS Outposts.
+      </p>
+    </div>
+
+    <!-- Community Cloud -->
+    <div class="deploy-box">
+      <i class="fas fa-users icon"></i>
+      <h3>Community Cloud</h3>
+      <p>
+        Shared infrastructure among organizations with common goals, policies, or compliance requirements. Managed collaboratively.<br>
+        Examples: Government, Healthcare, Research communities.
+      </p>
+    </div>
+  </div>
+
+  <a href="index.html"><button class="next-btn">Finish / Home →</button></a>
+</main>
+
+<footer>
+  © <strong>Cloud Nova</strong> · Cloud Computing Basics
+</footer>
+
+</body>
+</html>

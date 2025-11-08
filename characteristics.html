@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Nova — Characteristics</title>
+<style>
+:root{
+  --bg-main:#FFFAE3;
+  --accent-primary:#F0C419;
+  --accent-secondary:#7B2CBF;
+  --text-main:#1A1A1A;
+  --text-muted:#4D4D4D;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+body{background:var(--bg-main);color:var(--text-main);}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;}
+
+/* Header */
+header{
+  position:fixed;top:0;left:0;width:100%;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:var(--bg-main);z-index:100;
+}
+.brand-menu{display:flex;align-items:center;gap:40px;}
+.brand{font-weight:900;font-size:24px;color:var(--text-main);}
+.nav-btns{display:flex;gap:20px;}
+.nav-btns button{background:transparent;border:none;color:#4D4D4D;padding:6px 12px;border-radius:8px;transition:0.2s;font-weight:700;}
+.nav-btns button:hover{color:var(--text-main);transform:translateY(-2px);}
+.nav-btns button.active{color:var(--text-main);border-bottom:2px solid var(--accent-primary);}
+
+/* Main Content */
+main{padding:160px 40px 80px 40px;max-width:900px;margin:0 auto;text-align:center;}
+h1{font-size:48px;font-weight:900;margin-bottom:40px;}
+.characteristics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:40px;}
+.char-box{background:#fff3c8;padding:20px;border-radius:20px;display:flex;flex-direction:column;align-items:center;gap:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);}
+.char-box svg{width:60px;height:60px;animation: floaty 4s ease-in-out infinite;}
+.char-box h3{font-size:20px;font-weight:700;color:var(--text-main);}
+.char-box p{font-size:16px;color:var(--text-muted);line-height:1.4;}
+
+/* Floating Animation */
+@keyframes floaty{0%{transform:translateY(0);}50%{transform:translateY(-10px);}100%{transform:translateY(0);}}
+
+/* NEXT button */
+.next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--accent-secondary),var(--accent-primary));color:#fff;padding:12px 24px;border:none;border-radius:12px;font-weight:700;font-size:16px;transition:0.2s;}
+.next-btn:hover{opacity:0.9;transform:translateY(-2px);}
+
+footer{text-align:center;color:#4D4D4D;margin:40px 0 80px;font-size:14px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand-menu">
+    <div class="brand">Cloud Nova</div>
+    <div class="nav-btns">
+      <button>Home</button>
+      <button>Cloud</button>
+      <button class="active">Characteristics</button>
+      <button>Platforms</button>
+      <button>Architecture</button>
+      <button>Service Models</button>
+      <button>Deployment</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1>Characteristics of Cloud</h1>
+  <div class="characteristics">
+    <!-- Characteristic 1 -->
+    <div class="char-box">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="30" fill="#F0C419"/>
+      </svg>
+      <h3>On-Demand Self-Service</h3>
+      <p>Users can provision resources automatically without human intervention.</p>
+    </div>
+
+    <!-- Characteristic 2 -->
+    <div class="char-box">
+      <svg viewBox="0 0 64 64">
+        <rect x="12" y="12" width="40" height="40" fill="#7B2CBF"/>
+      </svg>
+      <h3>Broad Network Access</h3>
+      <p>Accessible over the network through standard mechanisms and devices.</p>
+    </div>
+
+    <!-- Characteristic 3 -->
+    <div class="char-box">
+      <svg viewBox="0 0 64 64">
+        <polygon points="32,4 60,60 4,60" fill="#F0C419"/>
+      </svg>
+      <h3>Resource Pooling</h3>
+      <p>Provider’s computing resources are pooled to serve multiple consumers.</p>
+    </div>
+
+    <!-- Characteristic 4 -->
+    <div class="char-box">
+      <svg viewBox="0 0 64 64">
+        <ellipse cx="32" cy="32" rx="28" ry="16" fill="#7B2CBF"/>
+      </svg>
+      <h3>Rapid Elasticity</h3>
+      <p>Capabilities can be elastically scaled up or down to meet demand.</p>
+    </div>
+
+    <!-- Characteristic 5 -->
+    <div class="char-box">
+      <svg viewBox="0 0 64 64">
+        <path d="M32 4 L60 32 L32 60 L4 32 Z" fill="#F0C419"/>
+      </svg>
+      <h3>Measured Service</h3>
+      <p>Resource usage can be monitored, controlled, and reported for transparency.</p>
+    </div>
+  </div>
+
+  <!-- NEXT Button -->
+  <a href="platforms.html"><button class="next-btn">Next →</button></a>
+</main>
+
+<footer>
+  © <strong>Cloud Nova</strong> · Cloud Computing Basics
+</footer>
+
+</body>
+</html>
